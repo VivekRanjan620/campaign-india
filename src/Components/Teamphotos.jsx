@@ -4,7 +4,7 @@ import Akash from "../assets/Akash.jpeg";
 import Desktop from "../assets/Desktop.jpeg";
 import Har1 from "../assets/Har1.jpeg";
 import Img1 from "../assets/Img1.jpeg";
-import Kartik from "../assets/Kartik.jpeg";
+// import Kartik from "../assets/Kartik.jpeg";
 import Ranjit from "../assets/Ranjit.jpeg";
 import Shubham from "../assets/Shubham.jpeg";
 import Zohaib from "../assets/Zohaib.jpeg";
@@ -20,7 +20,7 @@ const images = [
   Desktop,
   Har1,
   Img1,
-  Kartik,
+  // Kartik,
   Ranjit,
   Shubham,
   Zohaib,
