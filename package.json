@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://VivekRanjan620.github.io/campaign-india",
+  "homepage": "https://VivekRanjan620.github.io/Campaign-India",
 
   "scripts": {
     "dev": "vite",
