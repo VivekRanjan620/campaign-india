@@ -58,7 +58,7 @@ const partyImgs = {
   "Congress":  Congress,
   "AAP":       AAP,
   "RJD":       RJD,
-  "JDU":       JDU,
+  // "JDU":       JDU,
   "SP":        SP,
   "BSP":       BSP,
   "NCP":       NCP,
