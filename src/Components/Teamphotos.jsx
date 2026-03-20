@@ -6,7 +6,7 @@ import Har1 from "../assets/Har1.jpeg";
 import Img1 from "../assets/Img1.jpeg";
 // import Kartik from "../assets/Kartik.jpeg";
 import Ranjit from "../assets/Ranjit.jpeg";
-import Shubham from "../assets/Shubham.jpeg";
+import shubham from "../assets/shubham.jpeg";
 import Zohaib from "../assets/Zohaib.jpeg";
 import Vishesh from "../assets/Vishesh.jpeg";
 import Mayank from "../assets/Mayank.jpeg";
@@ -22,7 +22,7 @@ const images = [
   Img1,
   // Kartik,
   Ranjit,
-  Shubham,
+  shubham,
   Zohaib,
   Vishesh,
   Mayank,
