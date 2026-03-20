@@ -4,7 +4,7 @@ import Akash from "../assets/Akash.jpeg";
 import Desktop from "../assets/Desktop.jpeg";
 import Har1 from "../assets/Har1.jpeg";
 import Img1 from "../assets/Img1.jpeg";
-import Kartik from "../assets/Kartik.jpeg";
+// import Kartik from "../assets/Kartik.jpeg";
 import Ranjit from "../assets/Ranjit.jpeg";
 import Shubham from "../assets/Shubham.jpeg";
 import Zohaib from "../assets/Zohaib.jpeg";
@@ -12,7 +12,7 @@ import Vishesh from "../assets/Vishesh.jpeg";
 import Mayank from "../assets/Mayank.jpeg";
 import Haroffice1 from "../assets/Har-office1.jpeg";
 import Har2 from "../assets/Har2.jpeg";
-import Kartik2 from "../assets/Kartik2.jpeg";
+import kar2 from "../assets/kar2.jpeg";
 
 const images = [
   Azka,
@@ -20,7 +20,7 @@ const images = [
   Desktop,
   Har1,
   Img1,
-  Kartik,
+  // Kartik,
   Ranjit,
   Shubham,
   Zohaib,
@@ -28,7 +28,7 @@ const images = [
   Mayank,
   Haroffice1,
   Har2,
-  Kartik2,
+  kar2,
 ];
 
 // Infinite loop — duplicate 2x, animation scrolls first half (-50%)
